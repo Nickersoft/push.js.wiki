@@ -6,3 +6,5 @@ This is a WIP Roadmap for the Push.js project, listed from highest priority to l
 - Releasing a plugin for GCM that allows for server-side notifications (v1.0)
 - Removing Firefox as a dependency for testing and replacing it with a headless browser like PhantomJS
    - Only issue is PhantomJS doesn't seem to support the JavaScript Notifications API
+- Add alternatives in case no notification can be shown (flashing tab text, etc.) (v1.0)
+- Reinvestigate IE issues and come up with a fix (v1.0)
