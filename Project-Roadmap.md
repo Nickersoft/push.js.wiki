@@ -5,6 +5,7 @@ This is a WIP Roadmap for the Push.js project, listed from highest priority to l
    - This is most likely due to the absence of code that needs to be present in sw.js, however this still needs to be tested
 - Removing Firefox as a dependency for testing and replacing it with a headless browser like PhantomJS
    - Only issue is PhantomJS doesn't seem to support the JavaScript Notifications API
+- Replace existing JavaScript with ES2015 JavaScript + Babel
 
 **Version 1.0**
 - Adding an extend() method to Push to allow for third-party plugins
