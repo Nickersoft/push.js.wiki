@@ -5,6 +5,7 @@ This is a WIP Roadmap for the Push.js project, listed from highest priority to l
    - Only issue is PhantomJS doesn't seem to support the JavaScript Notifications API
 - Replace existing JavaScript with ES2015 JavaScript + Babel
 - Improve testing coverage by a lot (kind of difficult seeing half the library relies on ServiceWorkers)
+- Display a custom error message if you attempt to create a mobile notification without using SSL
 
 **Version 1.0**
 - Adding an `extend()` method to Push to allow for third-party plugins
