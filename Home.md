@@ -1,1 +1,1 @@
-Welcome to the push.js wiki!
+Welcome to the Push.js Wiki! This will be primarily used to post roadmap and resource info, as that stuff is obviously way too long to stick in any sort of README.
