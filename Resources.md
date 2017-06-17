@@ -1,29 +1,20 @@
 A list of additional reading, tutorials, and resources regarding Push (originally found in the README):
 
 **English**
-
-[Push.js: An Introduction](https://blog.tylernickerson.com/push-js-an-introduction-49291ac986e8#.t7o5izwi9)
-
-[Quick Tip: The Easiest Way To Show Browser Notifications](http://tutorialzine.com/2017/01/the-easiest-way-to-show-browser-notifications/)
+- [Push.js: An Introduction](https://blog.tylernickerson.com/push-js-an-introduction-49291ac986e8#.t7o5izwi9)
+- [Quick Tip: The Easiest Way To Show Browser Notifications](http://tutorialzine.com/2017/01/the-easiest-way-to-show-browser-notifications/)
 
 **Deutsche**
-
-[Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
+- [Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
 
 **Español**
-
-[Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
-
-[Como crear notificaciones tipo facebook en php + Push.js | vlaz vela](https://www.youtube.com/watch?v=gb72QlYk9f8)
-
-[Mostrar notificaciones del navegador web](https://www.youtube.com/watch?v=oMS4CPXetlk)
-
-[Notificaciones en web con PushJS - Tutorial](https://www.youtube.com/watch?v=HY1SZTY8hVc&t=497s)
+- [Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
+- [Como crear notificaciones tipo facebook en php + Push.js | vlaz vela](https://www.youtube.com/watch?v=gb72QlYk9f8)
+- [Mostrar notificaciones del navegador web](https://www.youtube.com/watch?v=oMS4CPXetlk)
+-[Notificaciones en web con PushJS - Tutorial](https://www.youtube.com/watch?v=HY1SZTY8hVc&t=497s)
 
 **한글**
-
-[Push.js by Keen Dev](https://techstory.shma.so/push-js-897d5d467f94#.3m6cp34ok)
+- [push.js](https://techstory.shma.so/push-js-897d5d467f94#.3m6cp34ok)
 
 **日本語**
-
-[世界一簡単にブラウザのプッシュ通知を実装できる「Push.js」の使い方を徹底解説](https://ferret-plus.com/6035)
+- [世界一簡単にブラウザのプッシュ通知を実装できる「Push.js」の使い方を徹底解説](https://ferret-plus.com/6035)
