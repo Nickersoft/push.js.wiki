@@ -8,11 +8,12 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 
 **Deutsche**
 
-[Easy JavaScript Push Notification? Kein Problem!](https://www.youtube.com/watch?v=Ap5el3N74Ko)
+[Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
 
 **Español**
 
 [Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
+[Como crear notificaciones tipo facebook en php + Push.js | vlaz vela](https://www.youtube.com/watch?v=gb72QlYk9f8)
 
 **한글**
 
