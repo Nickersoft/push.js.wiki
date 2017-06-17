@@ -14,6 +14,8 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 
 [Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
 [Como crear notificaciones tipo facebook en php + Push.js | vlaz vela](https://www.youtube.com/watch?v=gb72QlYk9f8)
+[Mostrar notificaciones del navegador web](https://www.youtube.com/watch?v=oMS4CPXetlk)
+[Notificaciones en web con PushJS - Tutorial](https://www.youtube.com/watch?v=HY1SZTY8hVc&t=497s)
 
 **한글**
 
