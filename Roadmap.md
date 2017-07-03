@@ -1,7 +1,7 @@
 This is a WIP Roadmap for the Push.js project, listed from highest priority to lowest priority.
 
 **Incremental Fixes / Ongoing**
-- [ ] Switch all tests to utilize [BrowserStack](https://www.browserstack.com) instead of Firefox
+- [x] Switch all tests to utilize [BrowserStack](https://www.browserstack.com) instead of Firefox
 - [ ] Improve testing coverage by a lot (kind of difficult seeing half the library relies on ServiceWorkers)
 - [ ] Display a custom error message if you attempt to create a mobile notification without using SSL
 
