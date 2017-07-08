@@ -1,9 +1,9 @@
 This is a WIP Roadmap for the Push.js project, listed from highest priority to lowest priority.
 
 **Incremental Fixes / Ongoing**
-- [ ] Improve testing coverage by a lot (kind of difficult seeing half the library relies on ServiceWorkers)
-- [ ] Display a custom error message if you attempt to create a mobile notification without using SSL
-- [ ] Reinvestigate IE issues and come up with a fix
+- Improve testing coverage by a lot (kind of difficult seeing half the library relies on ServiceWorkers)
+- Display a custom error message if you attempt to create a mobile notification without using SSL
+- Reinvestigate IE issues and come up with a fix
 
 **Version 1.0**
 - [x] Adding an `extend()` method to Push to allow for third-party plugins
