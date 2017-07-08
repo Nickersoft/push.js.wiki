@@ -1,7 +1,7 @@
 This is a WIP Roadmap for the Push.js project, listed from highest priority to lowest priority.
 
 **Incremental Fixes / Ongoing**
-- Improve testing coverage by a lot (kind of difficult seeing half the library relies on ServiceWorkers)
+- Improve testing coverage (kind of difficult seeing half the library relies on ServiceWorkers)
 - Reinvestigate IE issues and come up with a fix
 
 **Version 1.0**
