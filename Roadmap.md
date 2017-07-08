@@ -9,5 +9,5 @@ This is a WIP Roadmap for the Push.js project, listed from highest priority to l
 - [x] Adding an `extend()` method to Push to allow for third-party plugins
 - [x] Releasing a plugin for GCM that allows for server-side notifications
 - [x] Switch all tests to utilize [BrowserStack](https://www.browserstack.com) instead of Firefox
-- [ ] Add alternatives in case no notification can be shown (flashing tab text, etc.)
+- [x] Add alternatives in case no notification can be shown (flashing tab text, etc.)
 - [x] Replace existing JavaScript with ES2015 JavaScript + Babel
