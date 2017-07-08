@@ -2,7 +2,6 @@ This is a WIP Roadmap for the Push.js project, listed from highest priority to l
 
 **Incremental Fixes / Ongoing**
 - Improve testing coverage by a lot (kind of difficult seeing half the library relies on ServiceWorkers)
-- Display a custom error message if you attempt to create a mobile notification without using SSL
 - Reinvestigate IE issues and come up with a fix
 
 **Version 1.0**
