@@ -8,6 +8,9 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 **Deutsche**
 - [Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
 
+**Français**
+- [Push.js, un plugin pour afficher des notifications navigateur2](https://blog.shevarezo.fr/post/2017/01/19/push-js-plugin-afficher-notifications-navigateur)
+
 **Español**
 - [Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
 - [Como crear notificaciones tipo facebook en php + Push.js | vlaz vela](https://www.youtube.com/watch?v=gb72QlYk9f8)
