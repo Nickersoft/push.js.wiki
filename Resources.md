@@ -3,6 +3,7 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 **English**
 - [Push.js: An Introduction](https://blog.tylernickerson.com/push-js-an-introduction-49291ac986e8#.t7o5izwi9)
 - [Quick Tip: The Easiest Way To Show Browser Notifications](http://tutorialzine.com/2017/01/the-easiest-way-to-show-browser-notifications/)
+- [Send Browser Push Notifications with Push.js](http://www.hongkiat.com/blog/browser-push-notifications-pushjs/)
 
 **Deutsche**
 - [Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
