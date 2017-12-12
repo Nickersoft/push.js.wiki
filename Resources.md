@@ -4,6 +4,7 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 - [Push.js: An Introduction](https://blog.tylernickerson.com/push-js-an-introduction-49291ac986e8#.t7o5izwi9)
 - [Quick Tip: The Easiest Way To Show Browser Notifications](http://tutorialzine.com/2017/01/the-easiest-way-to-show-browser-notifications/)
 - [Send Browser Push Notifications with Push.js](http://www.hongkiat.com/blog/browser-push-notifications-pushjs/)
+- [Push notifications to browser with Push.js](https://www.socketloop.com/tutorials/javascript-push-notifications-to-browser-with-push-js)
 
 **Deutsche**
 - [Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
@@ -14,9 +15,9 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 
 **Español**
 - [Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
-- [Como crear notificaciones tipo facebook en php + Push.js | vlaz vela](https://www.youtube.com/watch?v=gb72QlYk9f8)
+- [Como crear notificaciones tipo facebook en php + Push.js](https://www.youtube.com/watch?v=gb72QlYk9f8)
 - [Mostrar notificaciones del navegador web](https://www.youtube.com/watch?v=oMS4CPXetlk)
--[Notificaciones en web con PushJS - Tutorial](https://www.youtube.com/watch?v=HY1SZTY8hVc&t=497s)
+- [Notificaciones en web con PushJS - Tutorial](https://www.youtube.com/watch?v=HY1SZTY8hVc&t=497s)
 
 **한글**
 - [push.js](https://techstory.shma.so/push-js-897d5d467f94#.3m6cp34ok)
