@@ -9,7 +9,7 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 - [Push.js Tutorial – Javascript Desktop Notification](https://redstapler.co/push-js-tutorial-javascript-desktop-notification/)
 
 **Deutsche**
-- [Easy JavaScript Push Notification? Kein Problem! | #Tutorial #Webdesign](https://www.youtube.com/watch?v=Ap5el3N74Ko)
+- [Easy JavaScript Push Notification? Kein Problem!](https://www.youtube.com/watch?v=Ap5el3N74Ko)
 - [Push-Notifications für Webseiten: Integration und Umsetzung mit JavaScript](http://t3n.de/news/push-notifications-fuer-webseiten-713850/)
 
 **Français**
