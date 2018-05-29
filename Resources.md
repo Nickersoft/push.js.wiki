@@ -7,6 +7,7 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 - [Push notifications to browser with Push.js](https://www.socketloop.com/tutorials/javascript-push-notifications-to-browser-with-push-js)
 - [Using Push.js to Display Web Browser Notifications](https://sabe.io/tutorials/using-push-js-display-web-browser-notifications)
 - [Push.js Tutorial – Javascript Desktop Notification](https://redstapler.co/push-js-tutorial-javascript-desktop-notification/)
+- [Push.js Tutorial | Create Desktop Notification with Javascript](https://youtu.be/wSkDKg87sA4)
 
 **Deutsche**
 - [Easy JavaScript Push Notification? Kein Problem!](https://www.youtube.com/watch?v=Ap5el3N74Ko)
