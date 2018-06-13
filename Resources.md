@@ -15,7 +15,7 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 - [Push-Notifications für Webseiten: Integration und Umsetzung mit JavaScript](http://t3n.de/news/push-notifications-fuer-webseiten-713850/)
 
 **Français**
-- [Push.js, un plugin pour afficher des notifications navigateur2](https://blog.shevarezo.fr/post/2017/01/19/push-js-plugin-afficher-notifications-navigateur)
+- [Push.js, un plugin pour afficher des notifications navigateur](https://blog.shevarezo.fr/post/2017/01/19/push-js-plugin-afficher-notifications-navigateur)
 
 **Español**
 - [Notificaciones web Push (WebPush Notification) con Push.js](https://www.youtube.com/watch?v=s19Mr5AzrmA)
