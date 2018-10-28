@@ -33,4 +33,4 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 **中文**
 - [快速实现显示浏览器通知](http://www.jianshu.com/p/7166e80f7ee7)
 - [用SignaiR和Push.js完成消息推送代码详解](http://www.php.cn/csharp-article-361915.html)
-
+- [Push.js - Javascript桌面通知库](https://www.helloweba.net/javascript/505.html)
