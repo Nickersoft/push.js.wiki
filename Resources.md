@@ -23,6 +23,9 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 - [Mostrar notificaciones del navegador web](https://www.youtube.com/watch?v=oMS4CPXetlk)
 - [Notificaciones en web con PushJS - Tutorial](https://www.youtube.com/watch?v=HY1SZTY8hVc&t=497s)
 
+**Türk**
+- [Push.js Kullanarak Masaüstünde Notification | Bildirim Verdirmek](https://www.youtube.com/watch?v=VhMSHGxh6NI)
+
 **한글**
 - [push.js](https://techstory.shma.so/push-js-897d5d467f94#.3m6cp34ok)
 
