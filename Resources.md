@@ -32,6 +32,7 @@ A list of additional reading, tutorials, and resources regarding Push (originall
 **日本語**
 - [世界一簡単にブラウザのプッシュ通知を実装できる「Push.js」の使い方を徹底解説](https://ferret-plus.com/6035)
 - [ブラウザでプッシュ通知を実装してみた](http://www.casleyconsulting.co.jp/blog-engineer/javascript/%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E3%83%97%E3%83%83%E3%82%B7%E3%83%A5%E9%80%9A%E7%9F%A5%E3%82%92%E5%AE%9F%E8%A3%85%E3%81%97%E3%81%A6%E3%81%BF%E3%81%9F/)
+- [WEBサイトにプッシュ通知機能をつけるなら簡単なPush.jsがおすすめ](https://blog.universe-web.jp/5192/)
 
 **中文**
 - [快速实现显示浏览器通知](http://www.jianshu.com/p/7166e80f7ee7)
